@@ -1,0 +1,17 @@
+{
+  "name": "emixfg-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "EmixFG portfolio and Icon Vault — Minecraft thumbnails, identity PFPs and 3,825 searchable icons.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:vault": "node scripts/build.mjs --vault-only"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

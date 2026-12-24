@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emixfg.vercel.app/sitemap.xml
