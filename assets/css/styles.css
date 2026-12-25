@@ -366,16 +366,16 @@ button {
 .primary-nav {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
   margin-inline: auto;
 }
 .primary-nav a {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 8px 13px;
+  gap: 6px;
+  padding: 8px 11px;
   border-radius: 999px;
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 600;
   text-decoration: none;
   color: inherit;
@@ -1591,6 +1591,147 @@ button {
   color: inherit;
   font-weight: 600;
   text-underline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Free Editing Pack
+   -------------------------------------------------------------------------- */
+.section-pack {
+  overflow: clip;
+  background-color: var(--ink);
+  background-image: radial-gradient(rgba(244, 241, 234, 0.07) 1.2px, transparent 1.2px);
+  background-size: 28px 28px;
+  color: var(--bone);
+}
+.section-pack .wrap {
+  position: relative;
+  z-index: 1;
+}
+.pack-bg-icon {
+  position: absolute;
+  z-index: 0;
+  opacity: 0.1;
+  filter: grayscale(1) brightness(2.2);
+  pointer-events: none;
+}
+.pack-bg-icon--one {
+  top: -28px;
+  right: -26px;
+  width: clamp(150px, 20vw, 240px);
+  transform: rotate(14deg);
+}
+.pack-bg-icon--two {
+  bottom: -34px;
+  left: -28px;
+  width: clamp(96px, 12vw, 150px);
+  transform: rotate(-14deg);
+}
+.pack-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(26px, 4.5vw, 56px);
+}
+.pack-copy .lead {
+  max-width: 46ch;
+  margin-bottom: 22px;
+  color: #b7baad;
+}
+.pack-pills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+.pack-pills li {
+  padding: 7px 12px;
+  border: 1.5px solid rgba(244, 241, 234, 0.24);
+  border-radius: 999px;
+  color: #eceee5;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.pack-pills li:first-child {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.pack-card {
+  position: relative;
+  justify-self: end;
+  width: 100%;
+  max-width: 520px;
+  overflow: hidden;
+  padding: clamp(22px, 3vw, 32px);
+  border: 2px solid rgba(244, 241, 234, 0.22);
+  border-radius: 26px;
+  background: #13150f;
+  box-shadow: 8px 8px 0 var(--lime);
+}
+.pack-free {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 7px 15px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--ink);
+  box-shadow: 2px 2px 0 rgba(11, 12, 10, 0.4);
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transform: rotate(7deg);
+}
+.pack-icon {
+  width: 76px;
+  height: 76px;
+  margin-bottom: 18px;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 0 rgba(0, 0, 0, 0.3));
+}
+.pack-kicker {
+  margin: 0 0 6px;
+  color: var(--lime);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.pack-file {
+  margin: 0;
+  padding-bottom: 18px;
+  border-bottom: 1.5px solid rgba(244, 241, 234, 0.14);
+  color: var(--bone);
+  font-size: clamp(1rem, 1.4vw, 1.14rem);
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.pack-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 18px 0 14px;
+}
+.pack-actions .btn {
+  min-height: 50px;
+}
+.pack-note {
+  margin: 0;
+  color: #a4a79b;
+  font-size: 12.5px;
+  line-height: 1.6;
 }
 
 /* --------------------------------------------------------------------------
@@ -3904,8 +4045,13 @@ dialog.lightbox::backdrop {
   .pricing-grid,
   .brief-panel,
   .reviews-top,
-  .about-grid {
+  .about-grid,
+  .pack-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .pack-card {
+    justify-self: start;
+    max-width: 560px;
   }
   .about-grid {
     gap: 36px;
@@ -4131,6 +4277,12 @@ dialog.lightbox::backdrop {
     padding: 16px 13px;
     border-radius: 20px;
     box-shadow: 6px 6px 0 var(--ink);
+  }
+  .pack-bg-icon {
+    display: none;
+  }
+  .pack-card {
+    box-shadow: 6px 6px 0 var(--lime);
   }
   .mini-search {
     max-width: none;

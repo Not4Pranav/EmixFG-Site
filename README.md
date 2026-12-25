@@ -22,7 +22,7 @@ The build fails if any of the 3,825 icons fails to download/convert, or if the s
 ## Project layout
 
 ```
-index.html            Home: hero, process, work, PFPs, Vault teaser, pricing, brief builder, reviews, about, contact
+index.html            Home: hero, process, work, PFPs, Vault teaser, Free Editing Pack, pricing, brief builder, reviews, about, contact
 vault.html            The Icon Vault: search, categories, pagination, preview dialog
 licensing.html        Credits, usage notes, Minecraft disclaimer, corrections/takedowns
 404.html              Custom not-found page (uses <base href="/">)
@@ -54,6 +54,8 @@ Serve `dist/` with any static server. Without running the build, the HTML/CSS/JS
 
 The GitHub repository is connected to Vercel (project `emixfg`, Hobby team `W`). Vercel runs `node scripts/build.mjs` and serves `dist/`. Pushing to `main` triggers a new production deployment. The production site is publicly viewable at <https://emixfg.vercel.app>; if deployment protection is ever enabled on the project, turn it off again so the link stays public.
 
+The repo also has a public mirror at <https://github.com/Not4Pranav/EmixFG-Site> through the `site` remote. Push the same `main` commit to `origin` (private, Vercel deploy source) and `site` (public mirror) to keep both in sync.
+
 ## Content rules
 
 - Brand name is always **EmixFG**.
@@ -62,6 +64,7 @@ The GitHub repository is connected to Vercel (project `emixfg`, Hobby team `W`).
   - "NOT AN OFFICIAL MINECRAFT PRODUCT OR SERVICE. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
   - Minecraft icons are credited to ccLeaf Vault; artwork is © EmixFG and client work is portfolio use only.
 - Third-party names (Discord, YouTube, Behance, PayPal, Ko-fi, Spotify, Discord Nitro) appear as plain text links only — no third-party logo images.
+- The Free Editing Pack (`Emix_FG EDITING PACK PREMIUM.rar`, 691 MB) stays on Google Drive. The home-page `#pack` section links its direct download to `https://drive.usercontent.google.com/download?id=1dYIhTiriUN16NlxOB6eGSqpDMV9hB7Es&export=download&confirm=t`, with the Drive view page as fallback; the archive is not committed to this repo.
 
 ## Credits
 
