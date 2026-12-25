@@ -52,7 +52,7 @@ Serve `dist/` with any static server. Without running the build, the HTML/CSS/JS
 
 ## Deploying
 
-The GitHub repository is connected to Vercel (project `emixfg`, Hobby team `W`). Vercel runs `node scripts/build.mjs` and serves `dist/`. Pushing to `main` triggers a new production deployment. Make sure Vercel Authentication / deployment protection is **off** for this project so `https://emixfg.vercel.app` is publicly viewable.
+The GitHub repository is connected to Vercel (project `emixfg`, Hobby team `W`). Vercel runs `node scripts/build.mjs` and serves `dist/`. Pushing to `main` triggers a new production deployment. The production site is publicly viewable at <https://emixfg.vercel.app>; if deployment protection is ever enabled on the project, turn it off again so the link stays public.
 
 ## Content rules
 

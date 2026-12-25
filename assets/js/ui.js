@@ -22,6 +22,13 @@
   var menu = document.querySelector('[data-mobile-menu]');
   var menuOpen = false;
   var menuLabel = toggle ? toggle.querySelector('.sr-only') : null;
+  var pageRegions = Array.prototype.slice.call(document.querySelectorAll('main, .site-footer'));
+
+  function setPageInert(value) {
+    pageRegions.forEach(function (el) {
+      if ('inert' in el) el.inert = value;
+    });
+  }
 
   function openMenu() {
     if (!menu || !toggle) return;
@@ -31,6 +38,7 @@
     if (menuLabel) menuLabel.textContent = 'Close menu';
     if (header) header.classList.add('is-menu-open');
     docEl.classList.add('modal-open');
+    setPageInert(true);
     var first = menu.querySelector('a, button');
     if (first) first.focus({ preventScroll: true });
   }
@@ -42,6 +50,7 @@
     toggle.setAttribute('aria-expanded', 'false');
     if (menuLabel) menuLabel.textContent = 'Open menu';
     if (header) header.classList.remove('is-menu-open');
+    setPageInert(false);
     if (!document.querySelector('dialog[open]')) docEl.classList.remove('modal-open');
     if (returnFocus) toggle.focus({ preventScroll: true });
   }
