@@ -63,7 +63,7 @@ The repo also has a public mirror at <https://github.com/Not4Pranav/EmixFG-Site>
 - The site is independent. Keep the footer disclaimer and the `licensing.html` credits if you edit the layout:
   - "NOT AN OFFICIAL MINECRAFT PRODUCT OR SERVICE. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
   - Minecraft icons are credited to ccLeaf Vault; artwork is © EmixFG and client work is portfolio use only.
-- Third-party names (Discord, YouTube, Behance, X (Twitter), PayPal, Ko-fi, Spotify, Discord Nitro) appear as plain text links only — no third-party logo images.
+- Third-party names (Discord, YouTube, Behance, X (Twitter), PayPal, Ko-fi, Spotify, Discord Nitro) appear as plain text links only, except the payment list's small PayPal, Ko-fi, Spotify and Discord brand marks, which identify those services. No third-party logo is used as site branding.
 - The Free Editing Pack (`Emix_FG EDITING PACK PREMIUM.rar`, 691 MB) stays on Google Drive. The home-page `#pack` section links its direct download to `https://drive.usercontent.google.com/download?id=1dYIhTiriUN16NlxOB6eGSqpDMV9hB7Es&export=download&confirm=t`, with the Drive view page as fallback; the archive is not committed to this repo.
 
 ## Credits
@@ -71,3 +71,4 @@ The repo also has a public mirror at <https://github.com/Not4Pranav/EmixFG-Site>
 - Artwork, portfolio copy and reviews: EmixFG.
 - Minecraft icons: [ccLeaf Vault / McIcons](https://ccvaults.com). Underlying Minecraft imagery belongs to Mojang Synergies AB / Microsoft.
 - Fonts: Bricolage Grotesque, Archivo and Instrument Serif (SIL Open Font License), via Fontsource.
+- Payment brand marks: [Simple Icons](https://simpleicons.org) (CC0); PayPal, Ko-fi, Spotify and Discord marks remain trademarks of their respective owners.
