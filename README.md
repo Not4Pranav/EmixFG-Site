@@ -22,7 +22,7 @@ The build fails if any of the 3,825 icons fails to download/convert, or if the s
 ## Project layout
 
 ```
-index.html            Home: hero, process, work, PFPs, Vault teaser, Free Editing Pack, pricing, brief builder, reviews, about, contact
+index.html            Home: hero, process, work, PFPs, Vault teaser, Free Editing Pack, pricing, brief builder, reviews, about, YouTube/X/Behance sections, contact
 vault.html            The Icon Vault: search, categories, pagination, preview dialog
 licensing.html        Credits, usage notes, Minecraft disclaimer, corrections/takedowns
 404.html              Custom not-found page (uses <base href="/">)
@@ -30,7 +30,7 @@ assets/css/styles.css Site design system and page styles
 assets/js/ui.js       Header, mobile menu, copy buttons, toast, scroll reveal
 assets/js/main.js     Home lightbox, commission brief builder, home Vault mini-search
 assets/js/vault.js    Icon Vault browser logic
-assets/img/           Portfolio artwork, PFPs, process art, avatars, brand marks
+assets/img/           Portfolio artwork, PFPs, process art, avatars, brand marks, social thumbnails
 assets/icons/         ~45 curated ccLeaf icons used for UI accents and home picks
 assets/fonts/         Self-hosted WOFF2 fonts
 scripts/build.mjs     Copies the site and calls the vault build
